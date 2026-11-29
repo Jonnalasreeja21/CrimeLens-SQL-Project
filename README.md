@@ -1,31 +1,25 @@
 # CrimeLens – Crime Management System
 
-## 📌 Project Overview
+CrimeLens is a MySQL database project for storing, managing, and analysing crime-related information. It models records for crimes, victims, suspects, police officers, cases, and evidence.
 
-CrimeLens is a **MySQL-based Crime Management System** developed to store, manage, and analyze crime-related information.
+## Project objectives
 
-The system manages details about **crimes, victims, suspects, police officers, cases, and evidence** using a relational database.
+- Organise crime-related records in a relational database
+- Maintain victim, suspect, officer, case, and evidence information
+- Track case and evidence relationships
+- Explore crime data by type, location, severity, and status
+- Practise SQL database design and reporting concepts
 
-## 🎯 Objectives
+## Technology
 
-- Store crime records efficiently
-- Maintain victim and suspect information
-- Manage police officers and cases
-- Track evidence related to crimes
-- Analyze crimes based on type, location, severity, and status
-- Generate useful crime reports
-- Practice advanced SQL concepts
+- MySQL
+- SQL
+- MySQL Workbench
+- Git and GitHub
 
-## 🛠️ Technologies Used
+## Database tables
 
-- **MySQL**
-- **SQL**
-- **Git**
-- **GitHub**
-
-## 🗃️ Database Tables
-
-The project contains the following tables:
+The project defines these tables:
 
 1. `crimes`
 2. `victims`
@@ -35,74 +29,55 @@ The project contains the following tables:
 6. `evidence`
 7. `crime_audit`
 
-## 🔑 SQL Concepts Implemented
+## SQL concepts
 
-- Database & Table Creation
-- Primary Keys
-- Foreign Keys
-- Constraints
-- INSERT / SELECT
-- WHERE
-- GROUP BY
-- ORDER BY
-- Aggregate Functions
-- JOINs
+- Database and table creation
+- Primary keys, foreign keys, and constraints
+- INSERT, SELECT, WHERE, GROUP BY, and ORDER BY
+- Aggregate functions and joins
 - Subqueries
 - Views
-- Stored Procedures
-- Functions
+- Stored procedures and functions
 - Triggers
 - Transactions
-- Indexes
-- Reports
+- Indexes and reports
 
-## 📊 Reports Generated
+## Relationships
 
-The system provides:
+- A crime can be associated with multiple victims.
+- A crime can be associated with multiple suspects.
+- A crime can have multiple cases.
+- An officer can handle multiple cases.
+- A crime can have multiple evidence records.
+- The audit table records supported crime-related activity.
 
-- Crime Summary Report
-- Location-wise Crime Report
-- Pending Cases Report
-- Monthly Crime Report
-- High-Severity Crime Report
+## Run the SQL project
 
-## 🔗 Database Relationships
+### 1. Install MySQL
 
-- A **crime** can have multiple victims
-- A **crime** can have multiple suspects
-- A **crime** can have multiple cases
-- An **officer** can handle multiple cases
-- A **crime** can have multiple evidence records
-- Crime activities can be tracked using the audit table
+Install MySQL Server and, optionally, MySQL Workbench.
 
-## 🚀 How to Run the Project
+### 2. Open the SQL script
 
-### Step 1: Install MySQL
+Open `crimelens.sql` in MySQL Workbench, or use the MySQL command-line client from the repository directory.
 
-Install **MySQL Server** and **MySQL Workbench**.
+### 3. Execute the script
 
-### Step 2: Open the SQL File
+Run the script to create the `crimelens` database, tables, sample data, views, procedures, functions, triggers, indexes, and report queries.
 
-Open `crimelens.sql` in MySQL Workbench.
+### 4. Verify the database
 
-### Step 3: Execute the Script
-
-Run the complete SQL script.
-
-The script will:
-
-- Create the `crimelens` database
-- Create all required tables
-- Insert sample data
-- Create views
-- Create procedures and functions
-- Create triggers
-- Demonstrate transactions
-- Create indexes
-- Generate reports
-
-### Step 4: Verify the Database
+Run:
 
 ```sql
 USE crimelens;
 SHOW TABLES;
+```
+
+## Repository
+
+[View CrimeLens on GitHub](https://github.com/Jonnalasreeja21/CrimeLens-SQL-Project)
+
+## Author
+
+Sreeja Jonnala
