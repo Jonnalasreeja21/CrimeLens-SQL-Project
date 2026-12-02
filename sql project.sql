@@ -76,8 +76,8 @@ values
 ('Sneha',30,'Female',2),
 ('Kiran',35,'Male',3),
 ('Anjali',28,'Female',4),
-('Vijay',40,'Male',5)
-select * from  victims;
+('Vijay',40,'Male',5);
+select * from victims;
 
 insert into suspects
 (name, age, gender, crime_id)
@@ -101,7 +101,7 @@ from crimes;
 -- Location-wise crime count
 select location, COUNT(*) as crime_count
 from crimes
-group by location
+group by location;
 
 -- Crime types
 select crime_type, COUNT(*) as total
@@ -245,7 +245,7 @@ insert into evidence
 (crime_id, evidence_type, evidence_description, collected_date)
 values
 (LAST_INSERT_ID(), 'Digital', 'Mobile device', '2026-04-10');
-commit
+commit;
 
 select * from crimes
 where crime_type = 'Cyber Crime';
