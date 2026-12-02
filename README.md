@@ -59,11 +59,11 @@ Install MySQL Server and, optionally, MySQL Workbench.
 
 ### 2. Open the SQL script
 
-Open `crimelens.sql` in MySQL Workbench, or use the MySQL command-line client from the repository directory.
+Open `sql project.sql` in MySQL Workbench, or use the MySQL command-line client from the repository directory.
 
 ### 3. Execute the script
 
-Run the script to create the `crimelens` database, tables, sample data, views, procedures, functions, triggers, indexes, and report queries.
+Run the script to create the `crimelens` database, tables, sample records, views, procedures, functions, triggers, indexes, and report queries. The script is an instructional SQL setup and is not designed as a repeatable migration for an already populated database.
 
 ### 4. Verify the database
 
